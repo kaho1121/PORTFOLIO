@@ -1,0 +1,487 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #4e3f3f;
+  background-color: #fff7f7;
+  font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ヘッダー */
+.header {
+  width: 100%;
+  height: 60px;
+  background-color: rgba(255, 255, 255, 0.7);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.nav-list {
+  height: 60px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 45px;
+  padding-right: 70px;
+  list-style: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* メインビジュアル */
+.hero {
+  height: calc(100vh - 80px);
+  min-height: 620px;
+
+  background-image: url("../images/tyekku.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transform: translateY(-30px);
+}
+
+.cat-icon {
+  width: 60px;
+  margin-bottom: 0px;
+  transform: translateX(-260px);
+}
+
+.main-logo {
+  width: 680px;
+  max-width: 90vw;
+}
+
+/* 共通 */
+.section {
+  padding: 70px 50px;
+}
+
+.section h2 {
+  font-size: 24px;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+}
+
+/* プロフィール */
+.profile {
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+  align-items: flex-start;
+}
+
+.profile-left {
+  width: 280px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.profile-left img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+}
+
+.profile-right {
+  width: 380px;
+}
+
+.profile-right h3 {
+  font-size: 22px;
+  border-bottom: 1px solid #4e3f3f;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+.profile-right h3 span {
+  font-size: 12px;
+  margin-left: 15px;
+}
+
+.profile-right dl {
+  font-size: 14px;
+  line-height: 2;
+}
+
+.profile-right dt {
+  font-weight: bold;
+  float: left;
+  width: 100px;
+}
+
+.profile-right dd {
+  margin-left: 110px;
+  margin-bottom: 18px;
+}
+
+/* スキル */
+.skill {
+  background-color: #fff;
+}
+
+.skill-box {
+  width: 700px;
+  margin: 0 auto 80px;
+  background-color: #fff5f5;
+  border-radius: 25px;
+  padding: 55px 50px 35px;
+  position: relative;
+}
+
+.skill-box h3 {
+  width: 280px;
+  padding: 12px 20px;
+  border: 1px solid #4e3f3f;
+  background-color: #fff;
+
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  font-size: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.skill-title img {
+  width: 21px;
+}
+
+.skill-box table {
+  width: 78%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.skill-box th {
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  padding-bottom: 25px;
+}
+
+.skill-box td {
+  padding: 16px 0;
+  font-size: 14px;
+}
+
+/* 1列目 */
+.skill-box th:nth-child(1),
+.skill-box td:nth-child(1) {
+  width: 33.3%;
+  text-align: center;
+}
+
+/* 2列目 */
+.skill-box th:nth-child(2),
+.skill-box td:nth-child(2) {
+  width: 33.3%;
+  text-align: center;
+}
+
+/* 3列目 */
+.skill-box th:nth-child(3),
+.skill-box td:nth-child(3) {
+  width: 33.3%;
+  text-align: center;
+}
+
+.coding-title img {
+  width: 21px;
+}
+
+/* WORKS */
+.works {
+  background-color: #fff7f7;
+}
+
+.works-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 70px;
+  margin-top: 70px;
+}
+
+.work-card {
+  width: 500px;
+  height: 230px;
+  background-color: #fff;
+  border: 2px solid #4e3f3f;
+  border-radius: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.work-card img {
+  width: 60%;
+}
+
+/* CONNECT */
+.connect {
+  background-color: #fff7f7;
+}
+
+.connect h2 {
+  font-size: 24px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.connect p {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+/* フッター */
+.footer {
+  height: 220px;
+
+  background-image: url("../images/tyekku.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  overflow: visible;
+}
+
+.footer-logo {
+  width: 280px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.copy {
+  font-size: 12px;
+  color: #4e3f3f;
+}
+
+.paw-btn {
+  position: absolute;
+  right: 55px;
+  bottom: 0;
+
+  width: 95px;
+  height: 125px;
+
+  text-decoration: none;
+}
+
+.paw-btn p {
+  position: absolute;
+  top: -18px;
+  right: -20px;
+
+  font-size: 16px;
+  font-weight: bold;
+  transform: rotate(25deg);
+}
+
+.paw-btn img {
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+
+  width: 95px;
+  transition: 0.3s;
+}
+
+.paw-btn:hover img {
+  transform: translateY(-5px);
+}
+
+
+/* 作品詳細ページ */
+.work-detail {
+  background-color: #fff;
+}
+
+.work-detail-hero {
+  height: 300px;
+  background-image: url("../images/tyekku.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding-top: 60px;
+}
+
+.work-detail-logo {
+  width: 330px;
+}
+
+.work-detail-inner {
+  width: 820px;
+  margin: 0 auto;
+  padding: 120px 0 60px;
+}
+
+.work-main-image {
+  width: 620px;
+  height: 300px;
+  border: 2px solid #4e3f3f;
+  border-radius: 30px;
+  margin: 0 auto 90px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.work-main-image img {
+  width: 55%;
+}
+
+.work-title-area {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  margin-bottom: 45px;
+}
+
+.work-category {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.work-title-area h1 {
+  font-size: 28px;
+  line-height: 1.4;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.work-line {
+  width: 100%;
+  height: 2px;
+  background-color: #4e3f3f;
+  margin-bottom: 70px;
+}
+
+.work-info {
+  width: 520px;
+  margin: 0 auto 100px;
+
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  row-gap: 18px;
+
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.work-info dt {
+  font-weight: bold;
+}
+
+.detail-section {
+  margin-bottom: 95px;
+}
+
+.detail-section h2 {
+  font-size: 22px;
+  font-weight: normal;
+  border-bottom: 2px solid #4e3f3f;
+  padding-bottom: 12px;
+  margin-bottom: 45px;
+  letter-spacing: 4px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.detail-section h2::before {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background-image: url("../images/pin.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.detail-section p {
+  width: 620px;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.9;
+  letter-spacing: 1px;
+}
+
+.point {
+  width: 620px;
+  margin: 0 auto 70px;
+}
+
+.point h3 {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.point p {
+  width: 100%;
+  margin: 0;
+}
+
